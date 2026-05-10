@@ -1,4 +1,4 @@
-```markdown
+
 <div align="center">
 
 # 🛡️  Web Application SecOps & WAF Implementation
