@@ -37,7 +37,7 @@ This capstone project was executed in a strictly isolated virtualization environ
 | **Course** | Proactive Computer Security |
 | **Instructors** | Dr. Maged Abdelaty, Eng. Eman, Eng. Marawan |
 | **Target Application** | "Student Portal v8" (Python / HTTP.server / SQLite) |
-| **Security Engineering Team** | Ziad Mahmoud Abdelgwad (2205021)<br>Abdallah Mohammed Hejazi (2205228)<br>Mohamed Hany Khattab (2205053)<br>Amina Ahmed Ferra (2205225)<br>Maryam Waheed Zamel (2205154)<br>Hanin Mohamed Hamouda (2205232)<br>Mayssoune Hussein Elmasry (2205251) |
+
 
 ---
 
