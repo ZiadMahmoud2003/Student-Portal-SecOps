@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🛡️  Web Application SecOps & WAF Implementation
+# 🛡️ Web Pentest & WAF Implementation
 
 **A Full-Lifecycle Vulnerability Assessment, WAF Implementation, and Secure Code Remediation Project.**
 
@@ -11,7 +11,7 @@
 [![BurpSuite](https://img.shields.io/badge/Burp_Suite-Red_Team-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)](https://portswigger.net/burp)
 [![OWASP](https://img.shields.io/badge/OWASP-Top_10-black?style=for-the-badge&logo=owasp&logoColor=white)](https://owasp.org/)
 
-📖 **[Read the Comprehensive Executive PDF Report Here](docs/Team_WAF_Security_Report.pdf)**
+🎥 **[Watch the Video Demo Here](https://drive.google.com/drive/folders/1ZXEajwWuduVuAYoXpV23CYoJCcBd3eDV?usp=sharing)** 📖 **[Read the Comprehensive Executive PDF Report Here](docs/Team_WAF_Security_Report.pdf)**
 
 </div>
 
